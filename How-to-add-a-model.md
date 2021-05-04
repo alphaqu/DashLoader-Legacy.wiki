@@ -1,6 +1,6 @@
 # Introduction
 The API works as a proxy to add support to mods without shipped dependencies. Your custom baked model will have a Dash equivalent. That Object will hold every single value that you wanna save but with annotations that the activej serializer can read.
-## Example
+## DashModel
 ### Values
 ```java
 @Serialize(order = 0)
@@ -55,5 +55,38 @@ This gets called when it has deserialized. This is where you create the original
     }
 ```
 This apply stage gets called after toUndash. This gets called when all of the models have been added to the Registry as the toUndash stage is multithreaded some models might not be added to the registry yet and trying to find a model from the registry might then fail. this is why all of those actions get later called on the apply stage.
-
-
+## DashModelFactory
+This is the proxy I've been talking about.
+```java
+@Override
+    public <K> DashModel toDash(BakedModel model, DashRegistry registry) {
+        return new DashBuiltinBakedModel((BuiltinBakedModel) model, registry);
+    }
+```
+This will get called when your BakedModel gets detected and we have 2 variables. The raw model and the Registry. Which in the ideal case should go directly to your DashBakedModel that we explained above.
+```java
+@Override
+    public Class<? extends BakedModel> getModelType() {
+        return BuiltinBakedModel.class;
+    }
+```
+Here you put in the model that you wanna serialize.
+```java
+@Override
+    public Class<? extends DashModel> getDashModelType() {
+        return DashBuiltinBakedModel.class;
+    }
+```
+And here you put in the Dash equivalent. 
+## Register
+To register your custom model you want to add it to your custom values in your `fabric.mod.json`
+```json
+...
+  "custom": {
+    "dashloader:customfactory":  [
+      "net.quantumfusion.dashloader.cache.models.factory.DashWeightedBakedModelFactory",
+      "net.quantumfusion.dashloader.cache.models.factory.DashMultipartBakedModelFactory"
+    ]
+  },
+...
+```
