@@ -49,6 +49,13 @@ Here is the other constructor. This gets called from your `DashModelFactory`. An
 ```
 This gets called when it has deserialized. This is where you create the original BakedModel through your proxy. We retrieve the sprite with the pointer from the serialization step and we set the values. 
 ```java
+@Override
+    public int getStage() {
+        return 2;
+    }
+```
+This sets when the model will be serialized. It starts with 0 and iterates up. This is made so that if you hold children models in your model you should have your parent at a higher value so the children are guaranteed to be created when the parent needs them.
+```java
     @Override
     public void apply(DashRegistry registry) {
         itemPropertyOverrides.applyOverrides(registry);
