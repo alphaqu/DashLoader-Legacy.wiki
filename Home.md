@@ -1,2 +1,2 @@
-## Welcome to the DashLoader wiki!
-If you wanna add a model go to the API section.
+#DashLoader - API
+Welcome to the DashLoader wiki. Here lies the documentation to add mod support to DashLoader.
