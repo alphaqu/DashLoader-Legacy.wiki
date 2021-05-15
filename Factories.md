@@ -1,5 +1,3 @@
-# Factories
-
 The basic implementation to add support through the API is through so-called "factories". These are objects that allow
 you to add support without requiring DashLoader in your mod. A basic factory might look like this.
 
