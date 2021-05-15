@@ -2,7 +2,7 @@ The basic implementation to add support through the API is through so-called "fa
 you to add support without requiring DashLoader in your mod. A basic factory might look like this.
 
 ```java
-public class CustomFactory implements Factory<OriginalObject, DashObject> {
+public class CustomFactory implements FactoryType {
     @Override
     public <K> DashObject toDash(OriginalObject object, DashRegistry registry, K var) {
         return new DashObject(variables...);
@@ -17,22 +17,16 @@ public class CustomFactory implements Factory<OriginalObject, DashObject> {
     public Class<? extends DashObject> getDashType() {
         return DashObject.class;
     }
-
-    @Override
-    public FactoryType getFactoryType() {
-        return FactoryType.TYPE;
-    }
 }
 ```
 
 ### Class header
 
-To create a factory you need to implement the `Factory` interface (If you are adding custom properties you REQUIRE to
-implement the `PropertyFactory` interface.). The type parameters are the
-`Object` that you are serializing and its target `Dashable` variant which the serializer can interpret.
+To create a factory you need to implement the `Factory` interface of the Type you are trying to add support to.
+For more info check the FactoryTypes info below in this page.
 
 ```java
-public class CustomFactory implements ProxyFactory<OriginalObject, DashObject>
+public class CustomFactory implements FactoryType
 ```
 
 ### Methods
@@ -70,33 +64,23 @@ public Class<?extends DashObject> getDashType(){
     }
 ```
 
-###
-
-Return the type of the Factory. This type indicates which kind of `Object` you are trying to add support to.
-
-```java
- @Override
-public FactoryType getFactoryType(){
-        return FactoryType.TYPE;
-        }
-```
-
 ## FactoryTypes
 
-The FactoryType declares the Type of object you are trying to add support to. You are required to declare this.
-Otherwise it will warn you in console about it not being set.
+The Factory that you implement needs to correspond to the Type of that object. 
+Below are the different types of `Factory` that you can implement.
+Some of these also populate the K var1 variable, and the usage of it is marked below.
+
 
 `K var1` returns:
-
-- `MODEL` List of predicates if available. else null.
-- `PROPERTY` Registry pointer of your property object.
-- `PREDICATE` Returns the state manager
-- `FONT` Nothing
+- `FontFactory` List of predicates if available. else null.
+- `PropertyFactory` Registry pointer of your property object.
+- `PredicateFactory` Returns the state manager
+- `FontFactory` Nothing
 
 ## PropertyFactory
 
 If you are adding custom properties you need to instead implement the `PropertyFactory` interface else it will not work.
-There are some key diffrences between this and the Factory.
+There are some key differences between this and the Factory.
 
 ### Format
 
@@ -143,12 +127,3 @@ public Class<?extends DashPropertyValue> getDashValueType(){
         return DashIntValue.class;
     }
 ```
-###
-Dont forget to declare the factory type to `Property`
-```java
-@Override
-    public FactoryType getFactoryType() {
-        return FactoryType.PROPERTY;
-    }
-```
-
