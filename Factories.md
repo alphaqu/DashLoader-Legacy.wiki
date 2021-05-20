@@ -127,3 +127,15 @@ public Class<?extends DashPropertyValue> getDashValueType(){
         return DashIntValue.class;
     }
 ```
+### Register
+If you have created your factories you want to tell DashLoader that they exist, you do this by creating a List in your `fabric.mod.json` and showing the file path here is an example
+```json
+...
+  "custom": {
+    "dashloader:factory":  [
+      "net.quantumfusion.dashloader.api.models.BasicBakedModelFactory",
+      "net.quantumfusion.dashloader.api.models.MultipartBakedModelFactory"
+     ],
+  }
+...
+```
