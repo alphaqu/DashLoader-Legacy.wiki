@@ -1,5 +1,5 @@
 
-# The Pages™™™™
+# Sidebar™
 
 ## Modules
 ### [Features](https://github.com/alphaqu/DashLoader/wiki/Features)
