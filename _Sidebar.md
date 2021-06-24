@@ -1,8 +1,14 @@
 
 # Quick Start
+
+***
+
 ## Modules
 ### [Features](https://github.com/alphaqu/DashLoader/wiki/Features)
 The modules of DashLoader, you are are lazy to add support or have weird conflicts read this page.
+
+
+***
 
 ## Custom Objects
 If you want native support and make your users enjoy a fast experience read these pages.
