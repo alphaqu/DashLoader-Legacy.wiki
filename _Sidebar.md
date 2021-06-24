@@ -1,5 +1,5 @@
 
-# Quick Start
+# The Pages™™™™
 
 ## Modules
 ### [Features](https://github.com/alphaqu/DashLoader/wiki/Features)
