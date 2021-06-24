@@ -1,8 +1,8 @@
 
 # What are they?
-Features are the modules of DashLoader and they work together to make Minecraft load as fast as possible. But sometimes some features make some mods incompatible as they might have conflicts or just no knowlage of what the mod does/has.
+Features are the modules of DashLoader and they work together to make Minecraft load as fast as possible. But sometimes some features make some mods incompatible as they might have conflicts or just no knowledge of what the mod does/has.
 # The features
-* `MODEL_LOADER` The modelLoader caches the models/blockstates/many atlases this is also the feature that causes most incompatibilities if you use any custom property/bakedModel classes you want to turn this off or add a Dash class to it that our serializer can understand.
+* `MODEL_LOADER` The ModelLoader caches the models/blockstates/many atlases this is also the feature that causes most incompatibilities if you use any custom property/bakedModel classes you want to turn this off or add a Dash class to it that our serializer can understand.
 * `PARTICLES` This one holds all of the particles and the particle atlas, if you do anything with particles and it does not work try turning this off and see if it fixes the issue.
 * `FONTS` Well it holds fonts! 
 * `SPLASH_TEXT` This one caches the Splash Text in the main menu (yes we did that)
