@@ -6,7 +6,7 @@ Features are the modules of DashLoader and they work together to make Minecraft 
 * `PARTICLES` This one holds all of the particles and the particle atlas, if you do anything with particles and it does not work try turning this off and see if it fixes the issue.
 * `FONTS` Well it holds fonts! 
 * `SPLASH_TEXT` This one caches the Splash Text in the main menu (yes we did that)
-* `SHADERS` Currently off by default
+* `SHADERS` The Shader cache.
 * `SOUND_DISABLE_EXIST_CHECK` This one turns off the check that checks if the sound file exists. if you are in dev and you work with sounds turning this feature off might save confusion in the future. 
 * `MODELIDENTIFIER_FASTEQUALS` This one overrides the .equals method in ModelIdentifier with a much faster one, if you also have a custom implementation you want to turn this off.
 * `UNICODETEXTUREFONT_FASTGETID` This adds a heavily optimized getId method to the UnicodeClass. Only turn this off if it's causing issues or if you use a different template.
