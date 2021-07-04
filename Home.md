@@ -10,9 +10,6 @@ DashLoader cannot do this automatically as it has no context for how the object 
 ## How
 In this case, how you add support is by making a DashObject which is a data object which holds the values you need to reconstruct the original object for the next launch. For example, if you have a PropertyValue that holds chars then you would save the chars with your Dash version and then just create back the PropertyValue with that char. 
 
-## DashRegistry
- `DashRegistry` holds common objects and deduplicates them to reduce memory and greatly increases speed. If your model, for example, holds a sprite you should not save the sprite in your model but instead, create a pointer to it through the `DashRegistry` which you get in your constructor by default. Then on the next launch, you can get back that sprite with `dashRegistry.getSprite(pointer);`
-
 ## I'm in!
 To add DashLoader to your dev env add this to your build.gradle file.
 
