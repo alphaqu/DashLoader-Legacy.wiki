@@ -4,7 +4,19 @@ The modules of DashLoader, if you are lazy to add support or have weird conflict
 
 ## Custom Objects
 If you want native support and make your users enjoy a fast experience read these pages.
-### [Factories](https://github.com/alphaqu/DashLoader/wiki/Factories)
-These create the Dash/Normal objects on serialization/deserialization. These are required so the serializer is aware and so it can create the object on the next launch.
-### [Dashable Interface](https://github.com/alphaqu/DashLoader/wiki/Dashable-Interface)
-These are a copy of your object but with the annotations that the ActiveJ Serializer needs to understand what to serialize.
+### Basics
+[Custom DashObjects Introduction]()
+
+[Serialization Annotations]()
+
+[Serialization Constructor]()
+
+### Guides
+
+[How to add custom BakedModel support]()
+
+[How to add custom Property support]()
+
+[How to add custom Font support]()
+
+[How to add custom Predicate support]()
