@@ -5,9 +5,9 @@ The modules of DashLoader, if you are lazy to add support or have weird conflict
 ## Custom Objects
 If you want native support and make your users enjoy a fast experience read these pages.
 ### Basics
-[Custom DashObjects Introduction]()
+[Custom DashObjects Introduction](https://github.com/alphaqu/DashLoader/wiki/Basics-for-Custom-DashObject)
 
-[Serialization Annotations]()
+[Serialization Annotations](https://github.com/alphaqu/DashLoader/wiki/ActiveJ-Annotations)
 
 [Serialization Constructor]()
 
