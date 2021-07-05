@@ -12,25 +12,25 @@
 
 ### BuiltIn DashObjects (Examples)
 #### Models: 
-* [BuiltinBakedModel](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/model/DashBuiltinBakedModel.java)
-* [BasicBakedModel](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/model/DashBasicBakedModel.java)
-* [WeightedBakedModel](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/model/DashWeightedBakedModel.java)
-* [MultipartBakedModel](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/model/DashMultipartBakedModel.java)
+* [BuiltinBakedModel](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/oskarstrom/dashloader/model/DashBuiltinBakedModel.java)
+* [BasicBakedModel](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/oskarstrom/dashloader/model/DashBasicBakedModel.java)
+* [WeightedBakedModel](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/oskarstrom/dashloader/model/DashWeightedBakedModel.java)
+* [MultipartBakedModel](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/oskarstrom/dashloader/model/DashMultipartBakedModel.java)
 #### Properties:
- * [BooleanProperty](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/blockstate/property/DashBooleanProperty.java)
- * [DirectionProperty](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/blockstate/property/DashDirectionProperty.java)
- * [EnumProperty](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/blockstate/property/DashEnumProperty.java)
- * [IntProperty](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/blockstate/property/DashIntProperty.java)
+ * [BooleanProperty](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/oskarstrom/dashloader/blockstate/property/DashBooleanProperty.java)
+ * [DirectionProperty](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/oskarstrom/oskarstrom/blockstate/property/DashDirectionProperty.java)
+ * [EnumProperty](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/oskarstrom/dashloader/blockstate/property/DashEnumProperty.java)
+ * [IntProperty](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/oskarstrom/dashloader/blockstate/property/DashIntProperty.java)
 #### Property Values:
- * [Boolean](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/blockstate/property/value/DashBooleanValue.java)
- * [Integer](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/blockstate/property/value/DashIntValue.java)
- * [Enum](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/blockstate/property/value/DashEnumValue.java)
- * [Direction](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/blockstate/property/value/DashDirectionValue.java)
+ * [Boolean](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/oskarstrom/dashloader/blockstate/property/value/DashBooleanValue.java)
+ * [Integer](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/oskarstrom/dashloader/blockstate/property/value/DashIntValue.java)
+ * [Enum](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/oskarstrom/dashloader/blockstate/property/value/DashEnumValue.java)
+ * [Direction](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/oskarstrom/dashloader/blockstate/property/value/DashDirectionValue.java)
 #### Fonts:
- * [UnicodeTextureFont](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/font/DashUnicodeFont.java)
- * [BitmapFont](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/font/DashBitmapFont.java)
- * [TrueTypeFont](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/font/DashTrueTypeFont.java)
- * [BlankFont](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/font/DashBlankFont.java)
+ * [UnicodeTextureFont](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/oskarstrom/dashloader/font/DashUnicodeFont.java)
+ * [BitmapFont](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/oskarstrom/dashloader/font/DashBitmapFont.java)
+ * [TrueTypeFont](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/oskarstrom/dashloader/font/DashTrueTypeFont.java)
+ * [BlankFont](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/oskarstrom/dashloader/font/DashBlankFont.java)
 
 ## Modules
 ### [Features](https://github.com/alphaqu/DashLoader/wiki/Features)
