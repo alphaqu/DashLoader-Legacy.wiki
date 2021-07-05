@@ -1,8 +1,5 @@
 DashObjects have a lot in common as they are all data classes. This page goes through all of the similarities but individual guides cover everything that is unique about the specific object you are trying to add support to.
 
-## DashRegistry
-The `DashRegistry` holds common objects and deduplicates them to reduce memory and greatly increases speed. If your model, for example, holds a sprite you should not save the sprite in your model but instead, create a pointer to it through the `DashRegistry`which you get in your constructor by default. Then on the next launch, you can get back that sprite with `dashRegistry.getSprite(pointer)`;
-
 
 ## @DashObject
 Every DashObject holds an annotation that tells what you are trying to add support to. In this case, this would be the original object that you are going to serialize for the next launch. Currently, this annotation is very simple but more features will come to it in the future.
