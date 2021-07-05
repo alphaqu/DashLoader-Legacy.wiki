@@ -13,12 +13,3 @@ If you want native support and make your users enjoy a fast experience read thes
 
 [DashRegistry](./DashRegistry)
 
-### Guides
-
-[How to add custom BakedModel support]()
-
-[How to add custom Property support]()
-
-[How to add custom Font support]()
-
-[How to add custom Predicate support]()
