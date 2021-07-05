@@ -15,7 +15,7 @@ To add DashLoader to your dev env add this to your build.gradle file.
 
 Dependencies:
 ```gradle
-modImplementation 'net.oskarstrom:DashLoader:2.0-dev9'
+modImplementation 'net.oskarstrom:DashLoader:2.0-dev11'
 ```
 Repositories:
 ```gradle
