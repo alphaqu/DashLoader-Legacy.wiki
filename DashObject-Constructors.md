@@ -5,7 +5,7 @@ DashLoader is very sensitive to constructors. But the basic format is that you h
 public DashObject(OriginalObject originalObject, DashRegistry dashRegistry) {
 }
 ```
-The Original object (AKA targetBbject) is the object you are adding support to, and the DashRegistry is covered more in its own article here. So as an example if you are adding support for an `IsAlphaProperty` the original object would be an IsAlphaProperty instance. 
+The Original object (AKA targetObject) is the object you are adding support to, and the DashRegistry is covered more in its own article here. So as an example if you are adding support for an `IsAlphaProperty` the original object would be an IsAlphaProperty instance. 
 
 In some cases, your constructor does not need some of the parameters and in those scenarios to cut down on code you can add an `@DashConstructor` annotation that modifies the required parameters. And increases code clarity. Here are all of the modes:
 ```java
