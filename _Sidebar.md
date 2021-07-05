@@ -13,3 +13,4 @@ If you want native support and make your users enjoy a fast experience read thes
 
 [DashRegistry](./DashRegistry)
 
+[Deserialization method (toUndash)](./toUndash)
