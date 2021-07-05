@@ -11,6 +11,8 @@ If you want native support and make your users enjoy a fast experience read thes
 
 [Serialization Constructor](./DashObject-Constructors)
 
+[DashRegistry](./DashRegistry)
+
 ### Guides
 
 [How to add custom BakedModel support]()
