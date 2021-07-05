@@ -5,15 +5,15 @@ The modules of DashLoader, if you are lazy to add support or have weird conflict
 ## Custom Objects
 If you want native support and make your users enjoy a fast experience read these pages.
 ### Basics
-[Custom DashObjects Introduction](./Basics-for-Custom-DashObject)
+ * [Custom DashObjects Introduction](./Basics-for-Custom-DashObject)
 
-[DashObject Creation](./DashObject-Creation)
+ * [DashObject Creation](./DashObject-Creation)
 
-[Serialization Annotations](./ActiveJ-Annotations)
+ * [Serialization Annotations](./ActiveJ-Annotations)
 
-[DashRegistry](./DashRegistry)
+ * [DashRegistry](./DashRegistry)
 
-[Deserialization method (toUndash)](./toUndash)
+ * [Deserialization method (toUndash)](./toUndash)
 
 ### BuiltIn DashObjects (Examples)
 #### Models: 
