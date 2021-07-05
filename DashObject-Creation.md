@@ -5,9 +5,9 @@ DashLoader is very sensitive to constructors. But the basic format is that you h
 public DashObject(OriginalObject originalObject, DashRegistry dashRegistry) {
 }
 ```
-The Original object (AKA targetObject) is the object you are adding support to, and the DashRegistry is covered more in its own article [here](./DashRegistry). So as an example if you are adding support for an `IsAlphaProperty` the original object would be an IsAlphaProperty instance. 
+The Original object (AKA targetObject) is the object you are adding support to, and the DashRegistry is covered more in its own article [here](https://github.com/alphaqu/DashLoader/wiki/DashRegistry). So as an example if you are adding support for an `IsAlphaProperty` the original object would be an IsAlphaProperty instance. 
 
-The creation constructor holds one purpose and it is to save all data required to reconstruct the object on next launch. The reason we do that is because the serializer has no context for what is important to save and what is not so you need to save all of the variables that you know you need and then create the original object back. Any variable that has the ActiveJ `@Serialize` annotation. will be saved for next launch. The reconstruction itself happens in the toUndash method covered [here](./toUndash).
+The creation constructor holds one purpose and it is to save all data required to reconstruct the object on next launch. The reason we do that is because the serializer has no context for what is important to save and what is not so you need to save all of the variables that you know you need and then create the original object back. Any variable that has the ActiveJ `@Serialize` annotation. will be saved for next launch. The reconstruction itself happens in the toUndash method covered [here](https://github.com/alphaqu/DashLoader/wiki/toUndash).
 
 Lets create a Creation Constructor for a ModelRotation as an example.
 
@@ -91,7 +91,7 @@ Every DashObject has another Constructor called the Serializer Constructor or Ac
 ```
 The `@Deserialize("")` Annotation tells the ActiveJ serializer that the parameter `components` in the constructor is the setter for the field `components`. 
 
-There is not much more to this constructor but please note that this is NOT where you want to reconstruct the original object as this part is single-threaded. This reconstruction should only happen in the intended method `toUndash`covered [here](./toUndash).
+There is not much more to this constructor but please note that this is NOT where you want to reconstruct the original object as this part is single-threaded. This reconstruction should only happen in the intended method `toUndash`covered [here](https://github.com/alphaqu/DashLoader/wiki/toUndash).
 ## Access
 The ActiveJ Serializer is highly sensitive to non-public constructor/fields. Please make all of your constructors public or the ActiveJ Serializer is going to throw an Exception which is sometimes very vague.
 
