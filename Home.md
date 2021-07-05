@@ -15,10 +15,10 @@ To add DashLoader to your dev env add this to your build.gradle file.
 
 Dependencies:
 ```gradle
-modImplementation 'com.github.alphaqu:DashLoader:(LATEST_TAG)'
+modImplementation 'net.oskarstrom:DashLoader:2.0-dev9'
 ```
 Repositories:
 ```gradle
-maven { url 'https://jitpack.io' }
+maven { url "https://oskarstrom.net/maven" }
 ```
 
