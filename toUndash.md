@@ -1,0 +1,1 @@
+Welcome to the last process of the DashAPI. This is your last journey for your DashObject and after this method, the DashObject will be killed and forgotten by a garbage collector.
