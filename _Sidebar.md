@@ -1,7 +1,3 @@
-## Modules
-### [Features](https://github.com/alphaqu/DashLoader/wiki/Features)
-The modules of DashLoader, if you are lazy to add support or have weird conflicts read this page.
-
 ## Custom Objects
 #### Basics
  * [Custom DashObjects Introduction](./Basics-for-Custom-DashObject)
@@ -35,3 +31,7 @@ The modules of DashLoader, if you are lazy to add support or have weird conflict
  * [BitmapFont](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/font/DashBitmapFont.java)
  * [TrueTypeFont](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/font/DashTrueTypeFont.java)
  * [BlankFont](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/font/DashBlankFont.java)
+
+## Modules
+### [Features](https://github.com/alphaqu/DashLoader/wiki/Features)
+The modules of DashLoader, if you are lazy to add support or have weird conflicts read this page.
