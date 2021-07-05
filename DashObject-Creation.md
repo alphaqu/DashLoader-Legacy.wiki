@@ -91,7 +91,7 @@ Every DashObject has another Constructor called the Serializer Constructor or Ac
 ```
 The `@Deserialize("")` Annotation tells the ActiveJ serializer that the parameter `components` in the constructor is the setter for the field `components`. 
 
-There is not much more to this constructor but please note that this is NOT where you want to reconstruct the original object as this part is single threaded and should instead be done in the intended method `toUndash` instead covered [here](./toUndash).
+There is not much more to this constructor but please note that this is NOT where you want to reconstruct the original object as this part is single-threaded. This reconstruction should only happen in the intended method `toUndash`covered [here](./toUndash).
 ## Access
 The ActiveJ Serializer is highly sensitive to non-public constructor/fields. Please make all of your constructors public or the ActiveJ Serializer is going to throw an Exception which is sometimes very vague.
 
