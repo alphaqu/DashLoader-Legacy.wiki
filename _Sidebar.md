@@ -7,9 +7,9 @@ If you want native support and make your users enjoy a fast experience read thes
 ### Basics
 [Custom DashObjects Introduction](./Basics-for-Custom-DashObject)
 
-[Serialization Annotations](./ActiveJ-Annotations)
+[DashObject Constructor](./DashObject-Constructors)
 
-[Serialization Constructor](./DashObject-Constructors)
+[Serialization Annotations](./ActiveJ-Annotations)
 
 [DashRegistry](./DashRegistry)
 
