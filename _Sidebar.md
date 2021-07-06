@@ -1,13 +1,9 @@
 ## Custom Objects
 #### Basics
  * [Custom DashObjects Introduction](./Basics-for-Custom-DashObject)
-
  * [DashObject Creation](./DashObject-Creation)
-
  * [Serialization Annotations](./ActiveJ-Annotations)
-
  * [DashRegistry](./DashRegistry)
-
  * [Deserialization method (toUndash)](./toUndash)
 
 ### BuiltIn DashObjects (Examples)
