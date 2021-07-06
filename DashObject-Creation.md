@@ -70,7 +70,7 @@ Lastly we have our Direction.Axis which we can in this case save as a `String` a
     }
 ```
 Now you are done with this constructor. Now create a Serializer Constructor which is covered below
-> See this example [here](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/quantumfusion/dashloader/model/components/DashModelRotation.java)
+> See this example [here](https://github.com/alphaqu/DashLoader/blob/master/src/main/java/net/oskarstrom/dashloader/model/components/DashModelRotation.java)
 
 # Serializer Constructor
 Every DashObject has another Constructor called the Serializer Constructor or ActiveJ Constructor. This is the constructor which the serializer uses to create your DashObject instance. Every field that you have added the `@Serialize(order = X)` annotation to is a parameter that the serializer will save which means that is it a required parameter in the constructor. So from our previous example this would be its serializer constructor:
