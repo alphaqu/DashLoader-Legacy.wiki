@@ -25,8 +25,7 @@ And we need to save them. The primative values `angle` and `rescale` are nativel
     @Serialize(order = 1)
     public final boolean rescale;
 
-    @DashConstructor(ConstructorType.OBJECT)
-    public DashModelRotation(ModelRotation modelRotation) {
+    public DashModelRotation(ModelRotation modelRotation, DashRegistry dashRegistry) {
         angle = modelRotation.angle;
         rescale = modelRotation.rescale;
     }
@@ -43,8 +42,7 @@ Now we need to serialize the other 2 values. and Vec3f already has a DashObject 
     @Serialize(order = 2)
     public final DashVec3f origin;
 
-    @DashConstructor(ConstructorType.OBJECT)
-    public DashModelRotation(ModelRotation modelRotation) {
+    public DashModelRotation(ModelRotation modelRotation, DashRegistry dashRegistry) {
         angle = modelRotation.angle;
         rescale = modelRotation.rescale;
         origin = new DashVec3f(modelRotation.origin);
@@ -64,8 +62,7 @@ Lastly we have our Direction.Axis which we can in this case save as a `String` a
     @Serialize(order = 3)
     public final String axis;
 
-    @DashConstructor(ConstructorType.OBJECT)
-    public DashModelRotation(ModelRotation modelRotation) {
+    public DashModelRotation(ModelRotation modelRotation, DashRegistry dashRegistry) {
         angle = modelRotation.angle;
         rescale = modelRotation.rescale;
         origin = new DashVec3f(modelRotation.origin);
