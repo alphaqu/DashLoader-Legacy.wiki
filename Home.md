@@ -15,10 +15,14 @@ To add DashLoader to your dev env add this to your build.gradle file.
 
 Dependencies:
 ```gradle
-modImplementation 'net.oskarstrom:DashLoader:2.0'
+modImplementation ('net.oskarstrom:DashLoader:2.1-dev4') {
+    exclude group: 'net.fabricmc.fabric-api'
+}
 ```
 Repositories:
 ```gradle
-maven { url "https://oskarstrom.net/maven" }
+	modImplementation ('net.oskarstrom:DashLoader:2.1-dev4') {
+		exclude group: 'net.fabricmc.fabric-api'
+	}
 ```
 
