@@ -21,8 +21,11 @@ modImplementation ('net.oskarstrom:DashLoader:2.1-dev4') {
 ```
 Repositories:
 ```gradle
-	modImplementation ('net.oskarstrom:DashLoader:2.1-dev4') {
-		exclude group: 'net.fabricmc.fabric-api'
+maven {
+	url "https://oskarstrom.net/maven"
+	content {
+		includeGroup "net.oskarstrom"
 	}
+}
 ```
 
